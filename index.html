@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta name="google-site-verification" content="UxLkyTfgrbjfHw1UVHWoljajFfHLh3SGZOSTlUd--LE" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platinum Realty Group | Luxury Real Estate & Property Solutions</title>
+    <!-- Google Fonts for Luxury Aesthetic -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #111111;
+            --secondary: #1a1a1a;
+            --accent: #d4af37; /* Luxury Gold */
+            --accent-hover: #b8972f;
+            --text-light: #ffffff;
+            --text-dark: #333333;
+            --text-muted: #aaaaaa;
+            --bg-light: #f9f9f9;
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Montserrat', sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: #ffffff;
+            scroll-behavior: smooth;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s ease;
+        }
+
+        /* --- HEADER & NAVIGATION --- */
+        header {
+            background-color: var(--primary);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+        }
+
+        .nav-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .brand img {
+            height: 50px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        .brand-name {
+            font-family: var(--font-heading);
+            color: var(--text-light);
+            font-size: 1.6rem;
+            font-weight: 600;
+            letter-spacing: 1px;
+        }
+
+        .brand-name span {
+            color: var(--accent);
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-menu a {
+            color: var(--text-light);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 500;
+        }
+
+        .nav-menu a:hover {
+            color: var(--accent);
+        }
+
+        /* --- HERO SECTION --- */
+        .hero {
+            position: relative;
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.7)), url('https://www.landleader.com/wp-content/uploads/2025/05/Smart-Ways-to-Grow-a-Property-Portfolio-Over-Time_-1536x658.png') no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: var(--text-light);
+            padding-top: 80px;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-family: var(--font-heading);
+            font-size: 3.5rem;
+            font-weight: 400;
+            margin-bottom: 20px;
+            letter-spacing: 2px;
+            line-height: 1.2;
+        }
+
+        .hero-content h1 span {
+            color: var(--accent);
+            display: block;
+            font-style: italic;
+        }
+
+        .hero-content p {
+            font-size: 1.1rem;
+            margin-bottom: 35px;
+            color: #dddddd;
+            font-weight: 300;
+            letter-spacing: 1px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 35px;
+            background-color: var(--accent);
+            color: var(--primary);
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            border: 1px solid var(--accent);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .btn:hover {
+            background-color: transparent;
+            color: var(--accent);
+        }
+
+        /* --- SECTION HEADINGS --- */
+        .section-header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .section-header h2 {
+            font-family: var(--font-heading);
+            font-size: 2.8rem;
+            font-weight: 400;
+            position: relative;
+            padding-bottom: 15px;
+            color: var(--primary);
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60px;
+            height: 2px;
+            background-color: var(--accent);
+        }
+
+        /* --- ABOUT US SECTION --- */
+        .about {
+            padding: 100px 20px;
+            background-color: var(--bg-light);
+        }
+
+        .about-container {
+            max-width: 1000px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .about p {
+            font-size: 1.1rem;
+            color: #555;
+            margin-bottom: 30px;
+            line-height: 1.8;
+        }
+
+        .btn-outline {
+            background-color: transparent;
+            color: var(--primary);
+            border: 1px solid var(--primary);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--primary);
+            color: #fff;
+        }
+
+        /* --- SERVICES SECTION --- */
+        .services {
+            padding: 100px 20px;
+        }
+
+        .services-grid {
+            max-width: 1200px;
+            margin: 0 auto 50px auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: #fff;
+            border: 1px solid #eee;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+            transition: transform 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .service-img {
+            height: 220px;
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .service-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .service-card:hover .service-img img {
+            transform: scale(1.1);
+        }
+
+        .service-info {
+            padding: 25px;
+            text-align: center;
+        }
+
+        .service-info h3 {
+            font-family: var(--font-heading);
+            font-size: 1.6rem;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .service-info p {
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .services-cta {
+            text-align: center;
+        }
+
+        /* --- TESTIMONIALS SECTION --- */
+        .testimonials {
+            padding: 100px 20px;
+            background-color: var(--secondary);
+            color: var(--text-light);
+        }
+
+        .testimonials .section-header h2 {
+            color: var(--text-light);
+        }
+
+        .testimonials-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .testimonial-card {
+            background-color: rgba(255,255,255,0.03);
+            border: 1px solid rgba(212,175,55,0.1);
+            padding: 35px;
+            border-radius: 4px;
+            position: relative;
+        }
+
+        .testimonial-card i.fa-quote-left {
+            color: var(--accent);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            font-size: 0.95rem;
+            color: #ccc;
+            margin-bottom: 20px;
+        }
+
+        .client-name {
+            font-family: var(--font-heading);
+            color: var(--accent);
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        /* --- FAQS SECTION --- */
+        .faqs {
+            padding: 100px 20px;
+            background-color: #fff;
+        }
+
+        .faqs-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+
+        .faq-question {
+            font-family: var(--font-heading);
+            font-size: 1.4rem;
+            color: var(--primary);
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .faq-answer {
+            font-size: 0.95rem;
+            color: #555;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            background-color: var(--primary);
+            color: var(--text-light);
+            padding: 80px 20px 20px 20px;
+            border-top: 2px solid var(--accent);
+        }
+
+        .footer-grid {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+            margin-bottom: 50px;
+        }
+
+        .footer-col h4 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+            font-weight: 500;
+            letter-spacing: 1px;
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--accent);
+            padding-left: 5px;
+        }
+
+        .contact-info-list {
+            list-style: none;
+        }
+
+        .contact-info-list li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            color: var(--text-muted);
+            font-size: 0.9rem;
+        }
+
+        .contact-info-list i {
+            color: var(--accent);
+            margin-top: 4px;
+        }
+
+        .copyright {
+            text-align: center;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 25px;
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .nav-menu { display: none; } /* Simplified for single-page setup */
+            .hero-content h1 { font-size: 2.4rem; }
+            .section-header h2 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER / NAVIGATION Menu -->
+    <header>
+        <div class="nav-container">
+            <div class="brand">
+                <img src="https://platinumaz.com/wp-content/uploads/2025/10/PRG-PNG.png" alt="Platinum Realty Group Logo">
+                <div class="brand-name">Platinum <span>Realty Group</span></div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact Us</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Elevating Your Lifestyle <span>With Trusted Expertise</span></h1>
+            <p>At Platinum Realty Group, we offer a complete range of real estate and property solutions designed for convenience, efficiency, and long-lasting value.</p>
+            <a href="https://platinumaz.com/" class="btn">Visit Website</a>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="about">
+        <div class="about-container">
+            <div class="section-header">
+                <h2>About Us</h2>
+            </div>
+            <p>Platinum Realty Group is a full-service property and real estate solutions provider, dedicated to managing, designing, and enhancing residential and commercial spaces. With a team of skilled professionals, we bring innovation, quality workmanship, and reliable service to every project we handle.</p>
+            <a href="https://platinumaz.com/about-us/" target="_blank" class="btn btn-outline">Read More About Us</a>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <div class="section-header">
+            <h2>Our Premium Services</h2>
+        </div>
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://www.landleader.com/wp-content/uploads/2025/05/Smart-Ways-to-Grow-a-Property-Portfolio-Over-Time_-1536x658.png" alt="Real Estate Service">
+                </div>
+                <div class="service-info">
+                    <h3>Real Estate</h3>
+                    <p>Expert advisory, high-profile buying, selling, and investment tracking tailored precisely to market cycles.</p>
+                </div>
+            </div>
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://avatars.mds.yandex.net/i?id=19bd10fc2102af6ffbf99b2e222a367e35a5e998-3688661-images-thumbs&n=13" alt="Property Management Service">
+                </div>
+                <div class="service-info">
+                    <h3>Property Management</h3>
+                    <p>Full-tier luxury oversight to keep your premium residential and commercial holdings working flawlessly.</p>
+                </div>
+            </div>
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://avatars.mds.yandex.net/i?id=2c9e45dc5cdb0c77e72de51c6b2a7103de1f5bf8-12854487-images-thumbs&n=13" alt="Architectural Design Service">
+                </div>
+                <div class="service-info">
+                    <h3>Architectural Design</h3>
+                    <p>Bespoke visual frameworks blending artistic design layouts with ultra-modern functionality solutions.</p>
+                </div>
+            </div>
+            <!-- Service 4 -->
+            <div class="service-card">
+                <div class="service-img">
+                    <img src="https://duotax.com.au/wp-content/uploads/capital-improvements-report-tax-liability.webp" alt="Home Improvement Service">
+                </div>
+                <div class="service-info">
+                    <h3>Home Improvement</h3>
+                    <p>Value-focused upgrades and premium transformations curated to amplify asset appreciation and aesthetic value.</p>
+                </div>
+            </div>
+        </div>
+        <div class="services-cta">
+            <a href="https://platinumaz.com/services/" target="_blank" class="btn">Explore All Services</a>
+        </div>
+    </section>
+
+    <!-- CUSTOMER REVIEWS SECTION -->
+    <section class="testimonials">
+        <div class="section-header">
+            <h2>Customer Reviews</h2>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <i class="fa fa-quote-left"></i>
+                <p>"Platinum Realty Group helped us locate our primary estate within weeks. Their dedication to premium architectural insight completely shifted our outlook."</p>
+                <div class="client-name">Sarah &amp; David K.</div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fa fa-quote-left"></i>
+                <p>"The single best property management team in Phoenix. Clear updates, complete luxury asset maintenance, and immediate professional communication."</p>
+                <div class="client-name">Marcus Thorne</div>
+            </div>
+            <div class="testimonial-card">
+                <i class="fa fa-quote-left"></i>
+                <p>"Outstanding home improvement execution. They elevated our modern build valuation by over 20% through smart layout optimizations."</p>
+                <div class="client-name">Elena Rostova</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQS SECTION -->
+    <section class="faqs">
+        <div class="section-header">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faqs-container">
+            <div class="faq-item">
+                <div class="faq-question">What areas do you primarily cover?</div>
+                <div class="faq-answer">We are based in Phoenix, Arizona, providing premium solutions through elite teams specializing across localized high-value regions.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How can I book weekend consultations?</div>
+                <div class="faq-answer">Our standard office schedules run Monday through Friday. Weekend discovery calls and onsite property walkthroughs are available entirely by appointment.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you assist with end-to-end renovations?</div>
+                <div class="faq-answer">Yes, we link Architectural Design seamlessly into Premium Home Improvements to provide complete turnkey luxury transformations.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER SECTION -->
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4>Platinum Realty Group</h4>
+                <p style="color: var(--text-muted); font-size: 0.9rem;">Platinum Realty Group — Delivering trusted property management, home improvement, architectural design, and real estate solutions.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Information</h4>
+                <ul class="contact-info-list">
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>11201 N Tatum Blvd, Ste 300,<br>Phoenix, AZ 85028 USA</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>623-800-9555</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>info@platinumaz.com</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Working Hours</h4>
+                <ul class="contact-info-list">
+                    <li>
+                        <i class="fa-solid fa-calendar-days"></i>
+                        <span><strong>Mon - Fri:</strong> 8:00 AM to 5:00 PM</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-clock"></i>
+                        <span><strong>Sat - Sun:</strong> By Appointment Only</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 The Ranking Geeks. All Rights Reserved.
+        </div>
+    </footer>
+
+</body>
+</html>
